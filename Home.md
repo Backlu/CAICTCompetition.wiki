@@ -4,8 +4,9 @@ Welcome to the CAICTCompetition wiki!
 ### Meeting Minutes
 [2017_07_19-Meeting-Minutes](https://github.com/Backlu/CAICTCompetition/wiki/2017_07_19-Meeting-Minutes)  
 [2017_07_14-Meeting-Minutes](https://github.com/Backlu/CAICTCompetition/wiki/2017_07_14-Meeting-Minutes)  
+[2017_08_07-Meeting Minuts](https://github.com/Backlu/CAICTCompetition/wiki/2017_08_07-Meeting-Minutes)  
 
-### Progress Update
+### Progress Update  
 [2017_07_12-Progress-Update](https://github.com/Backlu/CAICTCompetition/wiki/2017_07_12-Progress-Update)  
 [2017_07_14-Progress-Update](https://github.com/Backlu/CAICTCompetition/wiki/2017_07_14-Progress-Update-(Owen))  
 [2017_07_18-Progress-Update](https://github.com/Backlu/CAICTCompetition/wiki/2017_07_18-Meeting-Minutes)  
