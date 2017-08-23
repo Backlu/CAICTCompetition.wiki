@@ -15,4 +15,4 @@ Welcome to the CAICTCompetition wiki!
 [2017_07_21-Progress-Update](https://github.com/Backlu/CAICTCompetition/wiki/2017_07_21-Progress-Update)  
 [2017_07_25-Progress-Update](https://github.com/Backlu/CAICTCompetition/wiki/2017_07_25-Progress-Update)  
 [2017_08_07-Progress-Update](https://github.com/Backlu/CAICTCompetition/wiki/2017_08_07-Progress-Update)  
-
+[2017_08_23-Progress-Update](https://github.com/Backlu/CAICTCompetition/wiki/2017_08_23-Progress_Updates)
